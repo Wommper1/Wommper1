@@ -16,7 +16,37 @@ I'm the creator behind **The Level Everything Company**, an independent creator 
 
 ## Start with something real
 
-The four projects below are public. A release means there is a package to try, not that every feature has passed real-device testing. Platform requirements and limitations are in each repository.
+The seven projects below are public and free. A release means there is a package to try, not that every feature has passed real-device testing. Platform requirements and limitations are in each repository.
+
+### Stash — a notebook your AI can remember from
+
+A Windows app that keeps your notes and memories on your own PC, where you can read and correct them, and lets a connected AI look things up in them.
+
+- **Why it exists:** starting a new AI chat shouldn't mean explaining everything again, and an AI's memory should be something you can check.
+- **My part:** project direction and AI-assisted development.
+- **In the repository:** Rust, Tauri and TypeScript.
+- **Status:** v0.1.0, the first public version, for 64-bit Windows 10 and 11. Windows 10 hasn't been tested yet. The installer isn't code-signed, so Windows may warn about it, and some PCs will block it.
+- **Try or help:** [Windows download](https://github.com/LevelEverythingCompany/stash/releases/tag/v0.1.0) · [Screenshots, guide & source](https://github.com/LevelEverythingCompany/stash)
+
+### Outpost Kestrel — a space station drama, written as you play
+
+Five people with secrets are stuck on a failing outpost, and you are the voice on their intercom. An AI running on your PC writes the scenes.
+
+- **Why it exists:** explore a story game where a local AI writes each scene live.
+- **My part:** project direction and AI-assisted development.
+- **In the repository:** Python, an HTML interface, llama.cpp with a local Qwen model, and Kokoro voices. GPL-3.0-or-later.
+- **Status:** v1.0.0 released for 64-bit Windows 10 and 11. Needs 8 GB of memory and 4 GB of disk space; the AI model is a separate 2.7 GB download inside the game. The installer isn't code-signed.
+- **Try or help:** [Windows download](https://github.com/LevelEverythingCompany/outpost-kestrel/releases/latest) · [Screenshots, how to play & source](https://github.com/LevelEverythingCompany/outpost-kestrel)
+
+### Local Talk Radio — two AI hosts, one finished show
+
+Two AI hosts talk to each other, and the station turns it into a radio show with voices, music beds, commercial breaks and a transcript.
+
+- **Why it exists:** after years of helping local businesses get on the radio, I wanted to see if my own computer could run a whole station.
+- **My part:** project direction and AI-assisted development.
+- **In the repository:** TypeScript, Node.js, Express and Vite.
+- **Status:** v1.2.1 released; developed and tested on Windows. Needs a local model server such as LM Studio or Ollama. The download isn't code-signed. The station has no login, so keep it on your own PC.
+- **Try or help:** [Windows download](https://github.com/Wommper1/ai-talk-radio/releases/tag/v1.2.1) · [Source & instructions](https://github.com/Wommper1/ai-talk-radio) · [Getting started](https://github.com/Wommper1/ai-talk-radio/blob/master/docs/guides/GETTING_STARTED.md)
 
 ### Southern Indiana Lore — notice the stories around you
 
@@ -57,15 +87,15 @@ Local speech recognition and English captions for VRChat audio, with a desktop o
 - **Why it exists:** explore ways to make conversations easier to follow across languages.
 - **My part:** concept, product direction, and AI-assisted development and troubleshooting. I don't claim every component or line of code as work I wrote unaided.
 - **In the repository:** C#, WPF, .NET, NAudio process capture, Whisper.net and local speech models.
-- **Status:** v1.1.5 pre-release for Windows 11 x64. CPU processing; initial model download required. Headset, phone and full live-session acceptance checks remain open. The default branch includes newer development changes than this release. Independent project, unaffiliated with VRChat Inc.
-- **Try or help:** [Windows pre-release](https://github.com/Wommper1/VRChatUniversalTranslator/releases/tag/v1.1.5) · [Source, sample interface & quick start](https://github.com/Wommper1/VRChatUniversalTranslator) · [Verification record](https://github.com/Wommper1/VRChatUniversalTranslator/blob/main/VERIFICATION.md)
+- **Status:** v1.1.6 pre-release for Windows 11 x64. CPU processing; initial model download required. Headset, phone and full live-session acceptance checks remain open. Independent project, unaffiliated with VRChat Inc.
+- **Try or help:** [Windows pre-release](https://github.com/Wommper1/VRChatUniversalTranslator/releases/tag/v1.1.6) · [Source, sample interface & quick start](https://github.com/Wommper1/VRChatUniversalTranslator) · [Verification record](https://github.com/Wommper1/VRChatUniversalTranslator/blob/main/VERIFICATION.md)
 
 ## What I bring, and what I'm developing
 
 | Area | Where to look / how to read it |
 | --- | --- |
-| Software and application development | Four public applications above, with source and documentation. AI-assisted independent work; not a claim of professional engineering tenure. |
-| AI and local language models | I experiment with local AI and use AI tools to research, build and troubleshoot. The translator provides public evidence of local speech-model integration; other experiments are not presented as released products. |
+| Software and application development | Seven public applications above, with source and documentation. AI-assisted independent work; not a claim of professional engineering tenure. |
+| AI and local language models | I experiment with local AI and use AI tools to research, build and troubleshoot. The translator uses local speech models, and Outpost Kestrel and Local Talk Radio run on local language models. Other experiments are not presented as released products. |
 | Troubleshooting and practical solutions | Setup guides, diagnostics, known limits and verification records show the problems the projects address and what still needs testing. |
 | Marketing and customer-facing technology | Around 11 years across sales, marketing and customer-facing work, including mobile technology, B2B conversations, radio/digital advertising and store leadership. [My work background](https://leveleverythingcompany.github.io/story.html#experience). |
 | Photography, video and creative media | Photography and visual storytelling are part of my practice; WaveForgeVideo is one public tool. A selected photography portfolio is still to come. |
